@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.app {
+  margin-top: 100px;
+  background: #fff;
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+/* Top */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#themeBtn {
+  background: none;
+  font-size: 22px;
+  cursor: pointer;
+  border: none;
+}
+
+/* Inputs */
+.input-group {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+#addBtn {
+  padding: 0 18px;
+  border-radius: 10px;
+  border: none;
+  background: #ff9800;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+#searchInput {
+  margin-top: 12px;
+}
+
+/* List */
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+li {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* 🌙 DARK MODE */
+body.dark {
+  background: #121212;
+}
+
+body.dark .app {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark input {
+  background: #2a2a2a;
+  border-color: #444;
+  color: white;
+}
+
+body.dark li {
+  background: #2a2a2a;
+}
+
+body.dark #addBtn {
+  background: #ff9800;
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .app {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  input {
+    font-size: 14px;
+  }
+}
